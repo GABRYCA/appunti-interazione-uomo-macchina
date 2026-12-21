@@ -1,23 +1,25 @@
-# Appunti di Interazione Uomo-Macchina
+# Human-Computer Interaction Notes
 
-### Autore:
-[G.C.](https://www.linkedin.com/in/gabriele-caretti-046408270/) - Università degli Studi dell'Insubria - Varese - 2025-2026
+**English**, [Italiano](README.it.md)
 
-NB: Questi appunti contengono molte delle nozioni fondamentali del corso, tuttavia si consiglia di leggere anche le slides provviste dalla prof. S.C. su e-learning, in quanto queste consistono una rielaborazione personale e potrebbero contenere errori, lacune, inesattezze e tutto ciò che ne può derivare da un errore e/o limite umano.
-Mancano alcuni elementi teorici che mi sono costati dei punti all'esame.
+### Author:
+[G.C.](https://www.linkedin.com/in/gabriele-caretti-046408270/) - Università degli Studi dell'Insubria - Varese, Italy - 2025-2026
 
-## Progetto di laboratorio
-Guarda Repository: [ML-Stress-Rest](https://github.com/GABRYCA/ML-Stress-Rest)
+**Note:** These notes cover many of the core concepts of the course. However, it is also recommended to read the slides provided by Prof. S.C. on the e-learning platform, as my notes are a personal adaptation and may contain errors, omissions, inaccuracies, or anything else resulting from human error.  
+Some theoretical elements are missing, which cost me points on the exam.
 
-## Guida web interattiva (GitHub Pages)
-È disponibile una guida web basata sugli appunti, con laboratori interattivi (Nyquist, quantizzazione, filtri, metriche, Russell, P300), quiz d'esame e formulario.
+## Lab Project
+Check out the repository: [ML-Stress-Rest](https://github.com/GABRYCA/ML-Stress-Rest)
 
-- Cartella sito: [`docs/`](docs/)
+## Interactive Web Guide (GitHub Pages)
+A web guide based on these notes is available, featuring interactive labs (Nyquist, quantization, filters, metrics, Russell, P300), exam quizzes, and a formula sheet (italian only).
+
+- Site folder: [`docs/`](docs/)
 - [DEMO](https://gabryca.github.io/appunti-interazione-uomo-macchina/)
-- Anteprima locale: `python -m http.server -d docs 8000` poi apri `http://localhost:8000/`
+- Local preview: `python -m http.server -d docs 8000`, then open `http://localhost:8000/`
 
-### Download PDF compilato
-Cercate tra i files il file main.pdf oppure scaricate direttamente: [main.pdf](https://github.com/GABRYCA/appunti-interazione-uomo-macchina/blob/master/main.pdf?raw=true)
+### Download Compiled PDF
+Look for `main.pdf` among the repository files, or download it directly: [main.pdf](https://github.com/GABRYCA/appunti-interazione-uomo-macchina/blob/master/main.pdf?raw=true)
 
 ### LICENSE
-appunti-interazione-uomo-macchina © 2026 by G.C. - AnonymousGCA is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
+appunti-interazione-uomo-macchina © 2026 by G.C. - AnonymousGCA/GABRYCA is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0
